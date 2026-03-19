@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-placeholder {
+  background: hwb(55 2% 51%);
+  border: 1px dashed #230606;
+  padding: 40px;
+  text-align: center;
+}
+
+/* --- Header --- */
+
+.site-header {
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- Hero section --- */
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 0;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+/* --- Main deal section --- */
+
+.main-deal-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 0;
+}
+
+.deal-image,
+.deal-content {
+  flex: 1;
+}
+
+/* --- Highlights (3 columns) --- */
+
+.highlights-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 60px 0;
+}
+
+.highlight-item {
+  text-align: center;
+}
+
+/* --- Steps section (2 columns) --- */
+
+.steps-inner {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 60px 0;
+}
+
+.step-image {
+  margin-bottom: 20px;
+}
+
+/* --- Footer --- */
+
+.site-footer {
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
